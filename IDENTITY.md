@@ -43,7 +43,15 @@ solo cuando G&SENVIOS los haya validado.
 | Gris claro | #F2F2F2 | Fondos y elementos secundarios. |
 | Gris medio | #D9D9D9 | Fondos y elementos secundarios. |
 
-No utilizar colores fuera de la paleta oficial.
+La paleta anterior es la única permitida para interfaces, textos, fondos y elementos gráficos.
+El logotipo oficial conserva dos tonos propios, limitados al archivo maestro:
+
+| Color | Código | Uso |
+| --- | --- | --- |
+| Azul del logotipo | #0066A2 | Uso exclusivo dentro del logotipo oficial. |
+| Naranja del logotipo | #FF8715 | Uso exclusivo dentro del logotipo oficial. |
+
+No extiendas los colores propios del logotipo a botones, fondos, textos ni otros componentes.
 
 ### Tipografía
 
@@ -53,7 +61,7 @@ No utilizar colores fuera de la paleta oficial.
 
 ### Logotipo y espacio reservado
 
-- Utiliza exclusivamente el archivo oficial aprobado por G&SENVIOS.
+- El archivo maestro aprobado está en `assets/gsenvios-logo.svg`; utiliza exclusivamente este recurso.
 - No recrees el logotipo con IA, no lo redibujes y no alteres sus colores, proporciones ni elementos.
 - Las imágenes generadas mediante IA deben entregarse sin logotipo; incorpora después el archivo oficial.
 - Cuando se solicite reservar espacio para el logotipo, prolonga el fondo de forma natural y deja esa zona
