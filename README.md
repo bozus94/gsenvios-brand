@@ -25,6 +25,5 @@ requiere validación de G&SENVIOS antes de publicarse.
 
 ## Estado de los recursos
 
-La biblioteca todavía no incluye archivos maestros de logotipo. Añadirlos cuando la empresa confirme
-cuál es la versión oficial y esté alineada con la identidad vigente. No tratar los SVG de un proyecto
-como recursos maestros sin esa confirmación.
+La biblioteca incluye el archivo maestro aprobado en `assets/gsenvios-logo.svg`. Sus colores se
+conservan dentro del logotipo y sus tonos de uso exclusivo se especifican en `IDENTITY.md`.
